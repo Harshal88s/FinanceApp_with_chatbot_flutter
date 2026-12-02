@@ -7,7 +7,6 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:gsheets/gsheets.dart';
 
-const spreadsheetid = '1ByNKMtSmRaQ3XtijBLP4hFwmyVhIbwhqx-4e1NdZkZ4';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Firebase.initializeApp();
