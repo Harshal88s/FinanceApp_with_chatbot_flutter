@@ -20,7 +20,7 @@ class _ChatPageState extends State<ChatPage> {
   @override
   void initState() {
     chatGPT = OpenAI.instance.build(
-      token: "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",
+      token: const String.fromEnvironment('OPENAI_API_KEY'),
     );
     super.initState();
   }
